@@ -1,0 +1,134 @@
+timestamp,level,message,category
+2026-01-15 10:01:42,ERROR,No available license seats for uart_tx,license
+2026-01-15 10:04:38,WARNING,License checkout failed for feature alu,license
+2026-01-15 10:04:35,WARNING,Undeclared identifier 'data_bus' at line 2,syntax
+2026-01-15 10:05:31,ERROR,License checkout failed for feature synth,license
+2026-01-15 10:09:17,WARNING,Net clk_core has multiple drivers,connectivity
+2026-01-15 10:13:54,WARNING,Missing semicolon in module u_dma,syntax
+2026-01-15 10:13:45,WARNING,Hold time violated at register synth,timing
+2026-01-15 10:14:32,WARNING,Undeclared identifier 'alu' at line 17,syntax
+2026-01-15 10:15:00,WARNING,License checkout failed for feature data_bus,license
+2026-01-15 10:15:30,WARNING,No available license seats for fifo_ctrl,license
+2026-01-15 10:17:45,WARNING,Memory allocation of 81 MB failed,memory
+2026-01-15 10:17:04,WARNING,No available license seats for alu,license
+2026-01-15 10:19:40,ERROR,Hold time violated at register alu,timing
+2026-01-15 10:19:19,WARNING,Hold time violated at register fifo_ctrl,timing
+2026-01-15 10:24:58,WARNING,Process exceeded memory limit in stage fifo_ctrl,memory
+2026-01-15 10:25:10,WARNING,License server not responding after 70 retries,license
+2026-01-15 10:27:06,WARNING,Undeclared identifier 'uart_tx' at line 62,syntax
+2026-01-15 10:31:49,ERROR,Process exceeded memory limit in stage u_dma,memory
+2026-01-15 10:31:12,WARNING,Memory allocation of 82 MB failed,memory
+2026-01-15 10:32:41,WARNING,Missing semicolon in module alu,syntax
+2026-01-15 10:33:26,WARNING,Hold time violated at register clk_core,timing
+2026-01-15 10:34:53,WARNING,Floating input pin on instance data_bus,connectivity
+2026-01-15 10:34:51,WARNING,License server not responding after 44 retries,license
+2026-01-15 10:36:25,WARNING,Missing semicolon in module synth,syntax
+2026-01-15 10:39:01,ERROR,Clock fifo_ctrl has negative slack of -0.61 ns,timing
+2026-01-15 10:41:08,ERROR,Floating input pin on instance u_dma,connectivity
+2026-01-15 10:42:08,ERROR,"Setup violation on path fifo_ctrl, slack -0.69 ns",timing
+2026-01-15 10:43:46,ERROR,Memory allocation of 96 MB failed,memory
+2026-01-15 10:47:41,ERROR,License checkout failed for feature synth,license
+2026-01-15 10:49:21,WARNING,Missing semicolon in module fifo_ctrl,syntax
+2026-01-15 10:49:08,WARNING,Out of memory while elaborating clk_core,memory
+2026-01-15 10:51:11,WARNING,Missing semicolon in module clk_core,syntax
+2026-01-15 10:52:32,WARNING,License server not responding after 47 retries,license
+2026-01-15 10:53:01,ERROR,Memory allocation of 83 MB failed,memory
+2026-01-15 10:54:31,ERROR,License server not responding after 14 retries,license
+2026-01-15 10:55:09,ERROR,"Setup violation on path clk_core, slack -0.78 ns",timing
+2026-01-15 10:56:29,WARNING,No available license seats for data_bus,license
+2026-01-15 10:57:27,WARNING,Process exceeded memory limit in stage uart_tx,memory
+2026-01-15 10:58:25,WARNING,License server not responding after 59 retries,license
+2026-01-15 11:00:05,ERROR,License checkout failed for feature alu,license
+2026-01-15 11:00:37,ERROR,Port data_bus is unconnected,connectivity
+2026-01-15 11:00:26,ERROR,Memory allocation of 16 MB failed,memory
+2026-01-15 11:00:38,ERROR,No available license seats for alu,license
+2026-01-15 11:00:09,ERROR,Clock data_bus has negative slack of -0.28 ns,timing
+2026-01-15 11:00:23,ERROR,Syntax error near 'clk_core' at line 72,syntax
+2026-01-15 11:00:54,WARNING,Floating input pin on instance fifo_ctrl,connectivity
+2026-01-15 11:00:35,ERROR,Process exceeded memory limit in stage synth,memory
+2026-01-15 11:00:44,ERROR,Port fifo_ctrl is unconnected,connectivity
+2026-01-15 11:00:55,ERROR,Net alu has multiple drivers,connectivity
+2026-01-15 11:00:40,WARNING,License checkout failed for feature fifo_ctrl,license
+2026-01-15 11:01:24,ERROR,Clock data_bus has negative slack of -0.28 ns,timing
+2026-01-15 11:01:46,ERROR,Port clk_core is unconnected,connectivity
+2026-01-15 11:01:09,ERROR,Process exceeded memory limit in stage alu,memory
+2026-01-15 11:01:17,WARNING,Out of memory while elaborating synth,memory
+2026-01-15 11:01:26,ERROR,License server not responding after 57 retries,license
+2026-01-15 11:01:07,WARNING,Out of memory while elaborating clk_core,memory
+2026-01-15 11:01:19,WARNING,Memory allocation of 86 MB failed,memory
+2026-01-15 11:01:13,ERROR,"Setup violation on path fifo_ctrl, slack -0.39 ns",timing
+2026-01-15 11:01:00,ERROR,Net clk_core has multiple drivers,connectivity
+2026-01-15 11:01:34,ERROR,License checkout failed for feature fifo_ctrl,license
+2026-01-15 11:01:51,ERROR,Process exceeded memory limit in stage uart_tx,memory
+2026-01-15 11:02:01,ERROR,No available license seats for alu,license
+2026-01-15 11:02:36,ERROR,Hold time violated at register data_bus,timing
+2026-01-15 11:02:01,ERROR,License server not responding after 52 retries,license
+2026-01-15 11:02:58,ERROR,Missing semicolon in module u_dma,syntax
+2026-01-15 11:02:37,ERROR,License checkout failed for feature fifo_ctrl,license
+2026-01-15 11:02:47,ERROR,Hold time violated at register uart_tx,timing
+2026-01-15 11:02:40,ERROR,Port alu is unconnected,connectivity
+2026-01-15 11:02:22,WARNING,Out of memory while elaborating uart_tx,memory
+2026-01-15 11:02:16,ERROR,Syntax error near 'alu' at line 19,syntax
+2026-01-15 11:02:41,WARNING,Out of memory while elaborating uart_tx,memory
+2026-01-15 11:02:28,ERROR,No available license seats for uart_tx,license
+2026-01-15 11:03:20,ERROR,Process exceeded memory limit in stage synth,memory
+2026-01-15 11:03:30,ERROR,Port u_dma is unconnected,connectivity
+2026-01-15 11:03:22,ERROR,Net data_bus has multiple drivers,connectivity
+2026-01-15 11:03:03,ERROR,Net u_dma has multiple drivers,connectivity
+2026-01-15 11:03:39,ERROR,Port synth is unconnected,connectivity
+2026-01-15 11:03:50,ERROR,License server not responding after 71 retries,license
+2026-01-15 11:03:41,ERROR,Hold time violated at register uart_tx,timing
+2026-01-15 11:03:03,WARNING,Memory allocation of 20 MB failed,memory
+2026-01-15 11:03:41,ERROR,Floating input pin on instance alu,connectivity
+2026-01-15 11:03:33,WARNING,Missing semicolon in module u_dma,syntax
+2026-01-15 11:03:24,ERROR,Undeclared identifier 'clk_core' at line 37,syntax
+2026-01-15 11:03:50,ERROR,Floating input pin on instance data_bus,connectivity
+2026-01-15 11:04:35,ERROR,Port clk_core is unconnected,connectivity
+2026-01-15 11:04:58,ERROR,Net synth has multiple drivers,connectivity
+2026-01-15 11:04:42,ERROR,Undeclared identifier 'alu' at line 75,syntax
+2026-01-15 11:04:42,WARNING,Net synth has multiple drivers,connectivity
+2026-01-15 11:04:35,ERROR,Process exceeded memory limit in stage alu,memory
+2026-01-15 11:04:53,ERROR,Port synth is unconnected,connectivity
+2026-01-15 11:04:27,ERROR,Out of memory while elaborating synth,memory
+2026-01-15 11:04:13,ERROR,Hold time violated at register clk_core,timing
+2026-01-15 11:04:09,ERROR,License checkout failed for feature fifo_ctrl,license
+2026-01-15 11:04:56,ERROR,Process exceeded memory limit in stage uart_tx,memory
+2026-01-15 11:04:24,ERROR,Floating input pin on instance fifo_ctrl,connectivity
+2026-01-15 11:06:26,WARNING,Missing semicolon in module u_dma,syntax
+2026-01-15 11:07:51,WARNING,Missing semicolon in module fifo_ctrl,syntax
+2026-01-15 11:07:28,WARNING,Undeclared identifier 'synth' at line 74,syntax
+2026-01-15 11:08:10,WARNING,No available license seats for data_bus,license
+2026-01-15 11:08:03,WARNING,Out of memory while elaborating uart_tx,memory
+2026-01-15 11:09:48,WARNING,Out of memory while elaborating clk_core,memory
+2026-01-15 11:12:23,ERROR,License checkout failed for feature u_dma,license
+2026-01-15 11:13:18,ERROR,Port fifo_ctrl is unconnected,connectivity
+2026-01-15 11:14:57,WARNING,License server not responding after 1 retries,license
+2026-01-15 11:17:15,WARNING,Undeclared identifier 'alu' at line 7,syntax
+2026-01-15 11:18:40,WARNING,No available license seats for data_bus,license
+2026-01-15 11:21:50,ERROR,Clock data_bus has negative slack of -0.65 ns,timing
+2026-01-15 11:21:02,ERROR,Out of memory while elaborating u_dma,memory
+2026-01-15 11:22:46,WARNING,Port clk_core is unconnected,connectivity
+2026-01-15 11:23:34,WARNING,Port alu is unconnected,connectivity
+2026-01-15 11:24:02,WARNING,Clock uart_tx has negative slack of -0.59 ns,timing
+2026-01-15 11:26:30,ERROR,Memory allocation of 70 MB failed,memory
+2026-01-15 11:27:07,WARNING,Clock clk_core has negative slack of -0.35 ns,timing
+2026-01-15 11:27:57,WARNING,License server not responding after 57 retries,license
+2026-01-15 11:29:46,ERROR,Memory allocation of 11 MB failed,memory
+2026-01-15 11:30:06,ERROR,Missing semicolon in module clk_core,syntax
+2026-01-15 11:31:28,WARNING,Missing semicolon in module u_dma,syntax
+2026-01-15 11:31:50,ERROR,Memory allocation of 82 MB failed,memory
+2026-01-15 11:33:43,WARNING,Syntax error near 'fifo_ctrl' at line 78,syntax
+2026-01-15 11:37:33,ERROR,Clock fifo_ctrl has negative slack of -0.64 ns,timing
+2026-01-15 11:38:45,ERROR,Hold time violated at register uart_tx,timing
+2026-01-15 11:41:04,WARNING,Floating input pin on instance clk_core,connectivity
+2026-01-15 11:42:07,WARNING,Undeclared identifier 'data_bus' at line 29,syntax
+2026-01-15 11:42:01,ERROR,Syntax error near 'uart_tx' at line 64,syntax
+2026-01-15 11:46:41,WARNING,Out of memory while elaborating fifo_ctrl,memory
+2026-01-15 11:47:49,WARNING,Process exceeded memory limit in stage data_bus,memory
+2026-01-15 11:47:53,ERROR,No available license seats for uart_tx,license
+2026-01-15 11:50:35,WARNING,Hold time violated at register fifo_ctrl,timing
+2026-01-15 11:52:46,ERROR,Syntax error near 'synth' at line 80,syntax
+2026-01-15 11:52:05,ERROR,Floating input pin on instance alu,connectivity
+2026-01-15 11:53:31,WARNING,No available license seats for synth,license
+2026-01-15 11:53:30,WARNING,Memory allocation of 39 MB failed,memory
+2026-01-15 11:54:44,WARNING,License server not responding after 10 retries,license

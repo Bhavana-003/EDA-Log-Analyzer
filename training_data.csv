@@ -1,0 +1,401 @@
+message,category
+Clock alu has negative slack of -0.4 ns,timing
+Clock clk_core has negative slack of -0.32 ns,timing
+"Setup violation on path fifo_ctrl, slack -0.95 ns",timing
+"Setup violation on path synth, slack -0.95 ns",timing
+Clock alu has negative slack of -0.76 ns,timing
+Hold time violated at register alu,timing
+"Setup violation on path fifo_ctrl, slack -0.30 ns",timing
+Clock data_bus has negative slack of -0.4 ns,timing
+Clock fifo_ctrl has negative slack of -0.92 ns,timing
+Clock synth has negative slack of -0.70 ns,timing
+Hold time violated at register fifo_ctrl,timing
+Clock clk_core has negative slack of -0.1 ns,timing
+"Setup violation on path synth, slack -0.55 ns",timing
+Hold time violated at register clk_core,timing
+"Setup violation on path uart_tx, slack -0.44 ns",timing
+"Setup violation on path alu, slack -0.49 ns",timing
+"Setup violation on path clk_core, slack -0.45 ns",timing
+Clock clk_core has negative slack of -0.6 ns,timing
+Clock u_dma has negative slack of -0.69 ns,timing
+"Setup violation on path u_dma, slack -0.11 ns",timing
+Clock clk_core has negative slack of -0.81 ns,timing
+Clock uart_tx has negative slack of -0.47 ns,timing
+Clock fifo_ctrl has negative slack of -0.91 ns,timing
+"Setup violation on path alu, slack -0.85 ns",timing
+"Setup violation on path uart_tx, slack -0.38 ns",timing
+"Setup violation on path uart_tx, slack -0.30 ns",timing
+"Setup violation on path u_dma, slack -0.36 ns",timing
+Hold time violated at register synth,timing
+"Setup violation on path clk_core, slack -0.46 ns",timing
+"Setup violation on path synth, slack -0.35 ns",timing
+Clock synth has negative slack of -0.83 ns,timing
+"Setup violation on path data_bus, slack -0.82 ns",timing
+"Setup violation on path data_bus, slack -0.94 ns",timing
+"Setup violation on path fifo_ctrl, slack -0.60 ns",timing
+Hold time violated at register clk_core,timing
+Clock data_bus has negative slack of -0.29 ns,timing
+Clock clk_core has negative slack of -0.99 ns,timing
+"Setup violation on path fifo_ctrl, slack -0.5 ns",timing
+Hold time violated at register u_dma,timing
+"Setup violation on path fifo_ctrl, slack -0.73 ns",timing
+Clock clk_core has negative slack of -0.28 ns,timing
+Clock u_dma has negative slack of -0.51 ns,timing
+Clock u_dma has negative slack of -0.19 ns,timing
+Hold time violated at register fifo_ctrl,timing
+Clock data_bus has negative slack of -0.69 ns,timing
+Hold time violated at register synth,timing
+Hold time violated at register data_bus,timing
+Hold time violated at register fifo_ctrl,timing
+Clock u_dma has negative slack of -0.12 ns,timing
+"Setup violation on path uart_tx, slack -0.15 ns",timing
+"Setup violation on path synth, slack -0.21 ns",timing
+Clock u_dma has negative slack of -0.77 ns,timing
+"Setup violation on path u_dma, slack -0.49 ns",timing
+Clock u_dma has negative slack of -0.68 ns,timing
+Hold time violated at register data_bus,timing
+Clock synth has negative slack of -0.15 ns,timing
+Clock data_bus has negative slack of -0.97 ns,timing
+Hold time violated at register uart_tx,timing
+Hold time violated at register alu,timing
+Hold time violated at register fifo_ctrl,timing
+"Setup violation on path synth, slack -0.93 ns",timing
+Hold time violated at register data_bus,timing
+"Setup violation on path data_bus, slack -0.14 ns",timing
+Clock clk_core has negative slack of -0.82 ns,timing
+Clock data_bus has negative slack of -0.26 ns,timing
+"Setup violation on path clk_core, slack -0.98 ns",timing
+"Setup violation on path data_bus, slack -0.68 ns",timing
+"Setup violation on path data_bus, slack -0.42 ns",timing
+Hold time violated at register alu,timing
+Hold time violated at register uart_tx,timing
+"Setup violation on path alu, slack -0.31 ns",timing
+Clock alu has negative slack of -0.11 ns,timing
+Clock u_dma has negative slack of -0.9 ns,timing
+Clock uart_tx has negative slack of -0.17 ns,timing
+"Setup violation on path synth, slack -0.61 ns",timing
+Clock fifo_ctrl has negative slack of -0.34 ns,timing
+Clock uart_tx has negative slack of -0.78 ns,timing
+Hold time violated at register fifo_ctrl,timing
+Clock synth has negative slack of -0.26 ns,timing
+Clock clk_core has negative slack of -0.52 ns,timing
+Missing semicolon in module synth,syntax
+Undeclared identifier 'data_bus' at line 58,syntax
+Syntax error near 'fifo_ctrl' at line 29,syntax
+Syntax error near 'clk_core' at line 3,syntax
+Missing semicolon in module data_bus,syntax
+Missing semicolon in module fifo_ctrl,syntax
+Syntax error near 'synth' at line 81,syntax
+Syntax error near 'fifo_ctrl' at line 9,syntax
+Syntax error near 'uart_tx' at line 43,syntax
+Syntax error near 'data_bus' at line 31,syntax
+Undeclared identifier 'synth' at line 63,syntax
+Syntax error near 'data_bus' at line 17,syntax
+Missing semicolon in module data_bus,syntax
+Undeclared identifier 'fifo_ctrl' at line 61,syntax
+Undeclared identifier 'fifo_ctrl' at line 13,syntax
+Syntax error near 'synth' at line 56,syntax
+Undeclared identifier 'u_dma' at line 53,syntax
+Undeclared identifier 'uart_tx' at line 94,syntax
+Syntax error near 'synth' at line 84,syntax
+Missing semicolon in module alu,syntax
+Undeclared identifier 'synth' at line 44,syntax
+Syntax error near 'fifo_ctrl' at line 25,syntax
+Syntax error near 'data_bus' at line 58,syntax
+Syntax error near 'u_dma' at line 24,syntax
+Undeclared identifier 'u_dma' at line 32,syntax
+Syntax error near 'u_dma' at line 71,syntax
+Syntax error near 'alu' at line 84,syntax
+Missing semicolon in module uart_tx,syntax
+Syntax error near 'uart_tx' at line 31,syntax
+Syntax error near 'u_dma' at line 63,syntax
+Undeclared identifier 'fifo_ctrl' at line 52,syntax
+Syntax error near 'fifo_ctrl' at line 49,syntax
+Syntax error near 'u_dma' at line 34,syntax
+Undeclared identifier 'clk_core' at line 55,syntax
+Missing semicolon in module synth,syntax
+Missing semicolon in module synth,syntax
+Syntax error near 'fifo_ctrl' at line 38,syntax
+Syntax error near 'alu' at line 75,syntax
+Missing semicolon in module data_bus,syntax
+Missing semicolon in module clk_core,syntax
+Syntax error near 'data_bus' at line 62,syntax
+Missing semicolon in module uart_tx,syntax
+Syntax error near 'alu' at line 66,syntax
+Syntax error near 'uart_tx' at line 24,syntax
+Syntax error near 'data_bus' at line 9,syntax
+Missing semicolon in module uart_tx,syntax
+Undeclared identifier 'alu' at line 73,syntax
+Syntax error near 'data_bus' at line 77,syntax
+Syntax error near 'data_bus' at line 11,syntax
+Undeclared identifier 'synth' at line 75,syntax
+Missing semicolon in module data_bus,syntax
+Undeclared identifier 'fifo_ctrl' at line 86,syntax
+Missing semicolon in module clk_core,syntax
+Undeclared identifier 'u_dma' at line 17,syntax
+Missing semicolon in module synth,syntax
+Undeclared identifier 'clk_core' at line 97,syntax
+Syntax error near 'alu' at line 59,syntax
+Missing semicolon in module data_bus,syntax
+Syntax error near 'data_bus' at line 28,syntax
+Missing semicolon in module clk_core,syntax
+Undeclared identifier 'alu' at line 32,syntax
+Undeclared identifier 'clk_core' at line 21,syntax
+Undeclared identifier 'uart_tx' at line 70,syntax
+Missing semicolon in module clk_core,syntax
+Missing semicolon in module data_bus,syntax
+Missing semicolon in module uart_tx,syntax
+Undeclared identifier 'synth' at line 14,syntax
+Syntax error near 'clk_core' at line 15,syntax
+Syntax error near 'synth' at line 71,syntax
+Syntax error near 'clk_core' at line 37,syntax
+Missing semicolon in module fifo_ctrl,syntax
+Undeclared identifier 'fifo_ctrl' at line 88,syntax
+Missing semicolon in module uart_tx,syntax
+Missing semicolon in module u_dma,syntax
+Syntax error near 'alu' at line 82,syntax
+Undeclared identifier 'uart_tx' at line 36,syntax
+Syntax error near 'alu' at line 43,syntax
+Syntax error near 'synth' at line 34,syntax
+Syntax error near 'synth' at line 57,syntax
+Missing semicolon in module synth,syntax
+Floating input pin on instance alu,connectivity
+Port synth is unconnected,connectivity
+Floating input pin on instance alu,connectivity
+Floating input pin on instance data_bus,connectivity
+Net fifo_ctrl has multiple drivers,connectivity
+Net clk_core has multiple drivers,connectivity
+Net fifo_ctrl has multiple drivers,connectivity
+Port synth is unconnected,connectivity
+Net uart_tx has multiple drivers,connectivity
+Net data_bus has multiple drivers,connectivity
+Port fifo_ctrl is unconnected,connectivity
+Port u_dma is unconnected,connectivity
+Port synth is unconnected,connectivity
+Net uart_tx has multiple drivers,connectivity
+Floating input pin on instance uart_tx,connectivity
+Net fifo_ctrl has multiple drivers,connectivity
+Port u_dma is unconnected,connectivity
+Net fifo_ctrl has multiple drivers,connectivity
+Net clk_core has multiple drivers,connectivity
+Port fifo_ctrl is unconnected,connectivity
+Floating input pin on instance fifo_ctrl,connectivity
+Net clk_core has multiple drivers,connectivity
+Net clk_core has multiple drivers,connectivity
+Floating input pin on instance u_dma,connectivity
+Floating input pin on instance clk_core,connectivity
+Port clk_core is unconnected,connectivity
+Floating input pin on instance clk_core,connectivity
+Port data_bus is unconnected,connectivity
+Net synth has multiple drivers,connectivity
+Net data_bus has multiple drivers,connectivity
+Port u_dma is unconnected,connectivity
+Port clk_core is unconnected,connectivity
+Floating input pin on instance u_dma,connectivity
+Floating input pin on instance uart_tx,connectivity
+Floating input pin on instance synth,connectivity
+Floating input pin on instance synth,connectivity
+Net u_dma has multiple drivers,connectivity
+Floating input pin on instance clk_core,connectivity
+Net synth has multiple drivers,connectivity
+Floating input pin on instance clk_core,connectivity
+Net synth has multiple drivers,connectivity
+Net u_dma has multiple drivers,connectivity
+Net data_bus has multiple drivers,connectivity
+Port u_dma is unconnected,connectivity
+Net synth has multiple drivers,connectivity
+Port data_bus is unconnected,connectivity
+Net u_dma has multiple drivers,connectivity
+Port clk_core is unconnected,connectivity
+Port u_dma is unconnected,connectivity
+Floating input pin on instance synth,connectivity
+Net u_dma has multiple drivers,connectivity
+Floating input pin on instance fifo_ctrl,connectivity
+Net uart_tx has multiple drivers,connectivity
+Port synth is unconnected,connectivity
+Net data_bus has multiple drivers,connectivity
+Floating input pin on instance data_bus,connectivity
+Port uart_tx is unconnected,connectivity
+Port synth is unconnected,connectivity
+Port uart_tx is unconnected,connectivity
+Port alu is unconnected,connectivity
+Port u_dma is unconnected,connectivity
+Port u_dma is unconnected,connectivity
+Floating input pin on instance data_bus,connectivity
+Floating input pin on instance synth,connectivity
+Net u_dma has multiple drivers,connectivity
+Port synth is unconnected,connectivity
+Port uart_tx is unconnected,connectivity
+Port uart_tx is unconnected,connectivity
+Port fifo_ctrl is unconnected,connectivity
+Floating input pin on instance u_dma,connectivity
+Floating input pin on instance fifo_ctrl,connectivity
+Net fifo_ctrl has multiple drivers,connectivity
+Floating input pin on instance data_bus,connectivity
+Floating input pin on instance clk_core,connectivity
+Net data_bus has multiple drivers,connectivity
+Floating input pin on instance u_dma,connectivity
+Net fifo_ctrl has multiple drivers,connectivity
+Net u_dma has multiple drivers,connectivity
+Port uart_tx is unconnected,connectivity
+Net uart_tx has multiple drivers,connectivity
+License server not responding after 31 retries,license
+License server not responding after 10 retries,license
+No available license seats for clk_core,license
+License server not responding after 41 retries,license
+No available license seats for alu,license
+License checkout failed for feature fifo_ctrl,license
+No available license seats for fifo_ctrl,license
+License checkout failed for feature alu,license
+License server not responding after 70 retries,license
+License server not responding after 8 retries,license
+License checkout failed for feature uart_tx,license
+License server not responding after 75 retries,license
+No available license seats for alu,license
+No available license seats for u_dma,license
+License checkout failed for feature clk_core,license
+License server not responding after 54 retries,license
+No available license seats for synth,license
+No available license seats for uart_tx,license
+License checkout failed for feature u_dma,license
+License server not responding after 63 retries,license
+License checkout failed for feature u_dma,license
+No available license seats for synth,license
+No available license seats for fifo_ctrl,license
+License checkout failed for feature data_bus,license
+License checkout failed for feature u_dma,license
+No available license seats for synth,license
+License checkout failed for feature synth,license
+License checkout failed for feature uart_tx,license
+License checkout failed for feature alu,license
+License server not responding after 28 retries,license
+License server not responding after 44 retries,license
+License server not responding after 97 retries,license
+License server not responding after 11 retries,license
+License server not responding after 96 retries,license
+No available license seats for alu,license
+License checkout failed for feature synth,license
+No available license seats for alu,license
+License checkout failed for feature fifo_ctrl,license
+License checkout failed for feature data_bus,license
+License checkout failed for feature fifo_ctrl,license
+No available license seats for alu,license
+License checkout failed for feature u_dma,license
+License server not responding after 48 retries,license
+License checkout failed for feature data_bus,license
+No available license seats for synth,license
+License checkout failed for feature clk_core,license
+No available license seats for alu,license
+No available license seats for synth,license
+License server not responding after 26 retries,license
+License checkout failed for feature data_bus,license
+No available license seats for fifo_ctrl,license
+No available license seats for uart_tx,license
+No available license seats for data_bus,license
+No available license seats for uart_tx,license
+License server not responding after 55 retries,license
+No available license seats for clk_core,license
+No available license seats for synth,license
+License checkout failed for feature uart_tx,license
+License server not responding after 56 retries,license
+License server not responding after 59 retries,license
+No available license seats for fifo_ctrl,license
+License checkout failed for feature synth,license
+No available license seats for clk_core,license
+No available license seats for uart_tx,license
+License server not responding after 94 retries,license
+No available license seats for clk_core,license
+License checkout failed for feature uart_tx,license
+License server not responding after 32 retries,license
+License server not responding after 79 retries,license
+No available license seats for u_dma,license
+License checkout failed for feature u_dma,license
+License checkout failed for feature u_dma,license
+License server not responding after 34 retries,license
+License server not responding after 77 retries,license
+No available license seats for clk_core,license
+License checkout failed for feature data_bus,license
+License checkout failed for feature fifo_ctrl,license
+License server not responding after 72 retries,license
+License checkout failed for feature synth,license
+No available license seats for synth,license
+Memory allocation of 3 MB failed,memory
+Out of memory while elaborating clk_core,memory
+Memory allocation of 32 MB failed,memory
+Memory allocation of 75 MB failed,memory
+Memory allocation of 71 MB failed,memory
+Process exceeded memory limit in stage clk_core,memory
+Process exceeded memory limit in stage data_bus,memory
+Memory allocation of 59 MB failed,memory
+Memory allocation of 33 MB failed,memory
+Out of memory while elaborating alu,memory
+Out of memory while elaborating clk_core,memory
+Process exceeded memory limit in stage data_bus,memory
+Process exceeded memory limit in stage fifo_ctrl,memory
+Out of memory while elaborating synth,memory
+Memory allocation of 76 MB failed,memory
+Process exceeded memory limit in stage data_bus,memory
+Out of memory while elaborating uart_tx,memory
+Memory allocation of 47 MB failed,memory
+Out of memory while elaborating clk_core,memory
+Process exceeded memory limit in stage data_bus,memory
+Memory allocation of 7 MB failed,memory
+Process exceeded memory limit in stage clk_core,memory
+Out of memory while elaborating synth,memory
+Memory allocation of 2 MB failed,memory
+Process exceeded memory limit in stage clk_core,memory
+Memory allocation of 44 MB failed,memory
+Out of memory while elaborating alu,memory
+Memory allocation of 9 MB failed,memory
+Memory allocation of 10 MB failed,memory
+Process exceeded memory limit in stage synth,memory
+Out of memory while elaborating fifo_ctrl,memory
+Process exceeded memory limit in stage clk_core,memory
+Out of memory while elaborating alu,memory
+Memory allocation of 77 MB failed,memory
+Process exceeded memory limit in stage fifo_ctrl,memory
+Memory allocation of 57 MB failed,memory
+Memory allocation of 76 MB failed,memory
+Memory allocation of 73 MB failed,memory
+Process exceeded memory limit in stage alu,memory
+Process exceeded memory limit in stage alu,memory
+Out of memory while elaborating synth,memory
+Memory allocation of 11 MB failed,memory
+Out of memory while elaborating fifo_ctrl,memory
+Process exceeded memory limit in stage alu,memory
+Out of memory while elaborating u_dma,memory
+Process exceeded memory limit in stage data_bus,memory
+Memory allocation of 30 MB failed,memory
+Memory allocation of 37 MB failed,memory
+Process exceeded memory limit in stage uart_tx,memory
+Out of memory while elaborating synth,memory
+Memory allocation of 81 MB failed,memory
+Process exceeded memory limit in stage synth,memory
+Memory allocation of 70 MB failed,memory
+Out of memory while elaborating synth,memory
+Memory allocation of 19 MB failed,memory
+Out of memory while elaborating alu,memory
+Memory allocation of 96 MB failed,memory
+Process exceeded memory limit in stage clk_core,memory
+Out of memory while elaborating u_dma,memory
+Memory allocation of 52 MB failed,memory
+Memory allocation of 70 MB failed,memory
+Memory allocation of 11 MB failed,memory
+Process exceeded memory limit in stage alu,memory
+Process exceeded memory limit in stage clk_core,memory
+Memory allocation of 12 MB failed,memory
+Out of memory while elaborating synth,memory
+Process exceeded memory limit in stage alu,memory
+Process exceeded memory limit in stage uart_tx,memory
+Process exceeded memory limit in stage alu,memory
+Out of memory while elaborating u_dma,memory
+Process exceeded memory limit in stage u_dma,memory
+Out of memory while elaborating data_bus,memory
+Process exceeded memory limit in stage uart_tx,memory
+Out of memory while elaborating u_dma,memory
+Memory allocation of 42 MB failed,memory
+Process exceeded memory limit in stage alu,memory
+Memory allocation of 89 MB failed,memory
+Memory allocation of 85 MB failed,memory
+Memory allocation of 98 MB failed,memory
+Process exceeded memory limit in stage alu,memory

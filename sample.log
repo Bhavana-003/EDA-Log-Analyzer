@@ -1,0 +1,303 @@
+2026-01-15 10:00:20 INFO: Stage completed
+2026-01-15 10:01:42 ERROR: No available license seats for uart_tx
+2026-01-15 10:02:03 INFO: Stage completed
+2026-01-15 10:02:23 INFO: Stage completed
+2026-01-15 10:02:31 INFO: Stage completed
+2026-01-15 10:03:03 INFO: Stage completed
+2026-01-15 10:03:35 INFO: Stage completed
+2026-01-15 10:03:18 INFO: Stage completed
+2026-01-15 10:04:38 WARNING: License checkout failed for feature alu
+2026-01-15 10:04:35 WARNING: Undeclared identifier 'data_bus' at line 2
+2026-01-15 10:05:53 INFO: Stage completed
+2026-01-15 10:05:31 ERROR: License checkout failed for feature synth
+2026-01-15 10:06:45 INFO: Stage completed
+2026-01-15 10:06:53 INFO: Stage completed
+2026-01-15 10:06:30 INFO: Stage completed
+2026-01-15 10:07:09 INFO: Stage completed
+2026-01-15 10:08:38 INFO: Stage completed
+2026-01-15 10:08:56 INFO: Stage completed
+2026-01-15 10:09:17 WARNING: Net clk_core has multiple drivers
+2026-01-15 10:10:19 INFO: Stage completed
+2026-01-15 10:11:42 INFO: Stage completed
+2026-01-15 10:11:09 INFO: Stage completed
+2026-01-15 10:11:30 INFO: Stage completed
+2026-01-15 10:12:48 INFO: Stage completed
+2026-01-15 10:12:29 INFO: Stage completed
+2026-01-15 10:13:54 WARNING: Missing semicolon in module u_dma
+2026-01-15 10:13:45 WARNING: Hold time violated at register synth
+2026-01-15 10:14:42 INFO: Stage completed
+2026-01-15 10:14:32 WARNING: Undeclared identifier 'alu' at line 17
+2026-01-15 10:15:06 INFO: Stage completed
+2026-01-15 10:15:00 WARNING: License checkout failed for feature data_bus
+2026-01-15 10:15:30 WARNING: No available license seats for fifo_ctrl
+2026-01-15 10:16:44 INFO: Stage completed
+2026-01-15 10:16:05 INFO: Stage completed
+2026-01-15 10:17:45 WARNING: Memory allocation of 81 MB failed
+2026-01-15 10:17:04 WARNING: No available license seats for alu
+2026-01-15 10:18:58 INFO: Stage completed
+2026-01-15 10:19:40 ERROR: Hold time violated at register alu
+2026-01-15 10:19:19 WARNING: Hold time violated at register fifo_ctrl
+2026-01-15 10:20:50 INFO: Stage completed
+2026-01-15 10:21:23 INFO: Stage completed
+2026-01-15 10:22:33 INFO: Stage completed
+2026-01-15 10:22:43 INFO: Stage completed
+2026-01-15 10:23:05 INFO: Stage completed
+2026-01-15 10:24:58 WARNING: Process exceeded memory limit in stage fifo_ctrl
+2026-01-15 10:24:14 INFO: Stage completed
+2026-01-15 10:24:16 INFO: Stage completed
+2026-01-15 10:25:00 INFO: Stage completed
+2026-01-15 10:25:10 WARNING: License server not responding after 70 retries
+2026-01-15 10:26:22 INFO: Stage completed
+2026-01-15 10:27:27 INFO: Stage completed
+2026-01-15 10:27:29 INFO: Stage completed
+2026-01-15 10:27:06 WARNING: Undeclared identifier 'uart_tx' at line 62
+2026-01-15 10:28:22 INFO: Stage completed
+2026-01-15 10:29:44 INFO: Stage completed
+2026-01-15 10:29:53 INFO: Stage completed
+2026-01-15 10:29:17 INFO: Stage completed
+2026-01-15 10:30:43 INFO: Stage completed
+2026-01-15 10:31:49 ERROR: Process exceeded memory limit in stage u_dma
+2026-01-15 10:31:12 WARNING: Memory allocation of 82 MB failed
+2026-01-15 10:31:43 INFO: Stage completed
+2026-01-15 10:32:41 WARNING: Missing semicolon in module alu
+2026-01-15 10:32:50 INFO: Stage completed
+2026-01-15 10:32:37 INFO: Stage completed
+2026-01-15 10:33:26 WARNING: Hold time violated at register clk_core
+2026-01-15 10:33:08 INFO: Stage completed
+2026-01-15 10:34:53 WARNING: Floating input pin on instance data_bus
+2026-01-15 10:34:58 INFO: Stage completed
+2026-01-15 10:34:51 WARNING: License server not responding after 44 retries
+2026-01-15 10:35:04 INFO: Stage completed
+2026-01-15 10:36:25 WARNING: Missing semicolon in module synth
+2026-01-15 10:37:50 INFO: Stage completed
+2026-01-15 10:37:16 INFO: Stage completed
+2026-01-15 10:37:29 INFO: Stage completed
+2026-01-15 10:38:43 INFO: Stage completed
+2026-01-15 10:38:24 INFO: Stage completed
+2026-01-15 10:39:01 ERROR: Clock fifo_ctrl has negative slack of -0.61 ns
+2026-01-15 10:39:35 INFO: Stage completed
+2026-01-15 10:39:39 INFO: Stage completed
+2026-01-15 10:40:40 INFO: Stage completed
+2026-01-15 10:41:08 ERROR: Floating input pin on instance u_dma
+2026-01-15 10:41:02 INFO: Stage completed
+2026-01-15 10:42:08 ERROR: Setup violation on path fifo_ctrl, slack -0.69 ns
+2026-01-15 10:42:23 INFO: Stage completed
+2026-01-15 10:43:46 ERROR: Memory allocation of 96 MB failed
+2026-01-15 10:43:26 INFO: Stage completed
+2026-01-15 10:43:53 INFO: Stage completed
+2026-01-15 10:44:17 INFO: Stage completed
+2026-01-15 10:44:23 INFO: Stage completed
+2026-01-15 10:45:15 INFO: Stage completed
+2026-01-15 10:46:43 INFO: Stage completed
+2026-01-15 10:46:57 INFO: Stage completed
+2026-01-15 10:47:25 INFO: Stage completed
+2026-01-15 10:47:07 INFO: Stage completed
+2026-01-15 10:47:41 ERROR: License checkout failed for feature synth
+2026-01-15 10:48:01 INFO: Stage completed
+2026-01-15 10:48:21 INFO: Stage completed
+2026-01-15 10:48:08 INFO: Stage completed
+2026-01-15 10:49:53 INFO: Stage completed
+2026-01-15 10:49:21 WARNING: Missing semicolon in module fifo_ctrl
+2026-01-15 10:49:08 WARNING: Out of memory while elaborating clk_core
+2026-01-15 10:50:11 INFO: Stage completed
+2026-01-15 10:50:55 INFO: Stage completed
+2026-01-15 10:50:00 INFO: Stage completed
+2026-01-15 10:51:11 WARNING: Missing semicolon in module clk_core
+2026-01-15 10:51:08 INFO: Stage completed
+2026-01-15 10:52:07 INFO: Stage completed
+2026-01-15 10:52:32 WARNING: License server not responding after 47 retries
+2026-01-15 10:52:28 INFO: Stage completed
+2026-01-15 10:53:39 INFO: Stage completed
+2026-01-15 10:53:50 INFO: Stage completed
+2026-01-15 10:53:01 ERROR: Memory allocation of 83 MB failed
+2026-01-15 10:54:31 ERROR: License server not responding after 14 retries
+2026-01-15 10:55:09 ERROR: Setup violation on path clk_core, slack -0.78 ns
+2026-01-15 10:55:17 INFO: Stage completed
+2026-01-15 10:55:37 INFO: Stage completed
+2026-01-15 10:56:29 WARNING: No available license seats for data_bus
+2026-01-15 10:56:27 INFO: Stage completed
+2026-01-15 10:56:44 INFO: Stage completed
+2026-01-15 10:57:27 WARNING: Process exceeded memory limit in stage uart_tx
+2026-01-15 10:58:25 WARNING: License server not responding after 59 retries
+2026-01-15 10:58:06 INFO: Stage completed
+2026-01-15 10:59:42 INFO: Stage completed
+2026-01-15 10:59:09 INFO: Stage completed
+2026-01-15 11:00:05 ERROR: License checkout failed for feature alu
+2026-01-15 11:00:37 ERROR: Port data_bus is unconnected
+2026-01-15 11:00:26 ERROR: Memory allocation of 16 MB failed
+2026-01-15 11:00:38 ERROR: No available license seats for alu
+2026-01-15 11:00:09 ERROR: Clock data_bus has negative slack of -0.28 ns
+2026-01-15 11:00:23 ERROR: Syntax error near 'clk_core' at line 72
+2026-01-15 11:00:54 WARNING: Floating input pin on instance fifo_ctrl
+2026-01-15 11:00:35 ERROR: Process exceeded memory limit in stage synth
+2026-01-15 11:00:59 INFO: Stage completed
+2026-01-15 11:00:44 ERROR: Port fifo_ctrl is unconnected
+2026-01-15 11:00:55 ERROR: Net alu has multiple drivers
+2026-01-15 11:00:40 WARNING: License checkout failed for feature fifo_ctrl
+2026-01-15 11:01:24 ERROR: Clock data_bus has negative slack of -0.28 ns
+2026-01-15 11:01:46 ERROR: Port clk_core is unconnected
+2026-01-15 11:01:09 ERROR: Process exceeded memory limit in stage alu
+2026-01-15 11:01:17 WARNING: Out of memory while elaborating synth
+2026-01-15 11:01:26 ERROR: License server not responding after 57 retries
+2026-01-15 11:01:07 WARNING: Out of memory while elaborating clk_core
+2026-01-15 11:01:19 WARNING: Memory allocation of 86 MB failed
+2026-01-15 11:01:25 INFO: Stage completed
+2026-01-15 11:01:13 ERROR: Setup violation on path fifo_ctrl, slack -0.39 ns
+2026-01-15 11:01:00 ERROR: Net clk_core has multiple drivers
+2026-01-15 11:01:34 ERROR: License checkout failed for feature fifo_ctrl
+2026-01-15 11:01:51 ERROR: Process exceeded memory limit in stage uart_tx
+2026-01-15 11:02:01 ERROR: No available license seats for alu
+2026-01-15 11:02:36 ERROR: Hold time violated at register data_bus
+2026-01-15 11:02:01 ERROR: License server not responding after 52 retries
+2026-01-15 11:02:58 ERROR: Missing semicolon in module u_dma
+2026-01-15 11:02:37 ERROR: License checkout failed for feature fifo_ctrl
+2026-01-15 11:02:47 ERROR: Hold time violated at register uart_tx
+2026-01-15 11:02:40 ERROR: Port alu is unconnected
+2026-01-15 11:02:22 WARNING: Out of memory while elaborating uart_tx
+2026-01-15 11:02:16 ERROR: Syntax error near 'alu' at line 19
+2026-01-15 11:02:41 WARNING: Out of memory while elaborating uart_tx
+2026-01-15 11:02:49 INFO: Stage completed
+2026-01-15 11:02:28 ERROR: No available license seats for uart_tx
+2026-01-15 11:03:20 ERROR: Process exceeded memory limit in stage synth
+2026-01-15 11:03:30 ERROR: Port u_dma is unconnected
+2026-01-15 11:03:22 ERROR: Net data_bus has multiple drivers
+2026-01-15 11:03:03 ERROR: Net u_dma has multiple drivers
+2026-01-15 11:03:39 ERROR: Port synth is unconnected
+2026-01-15 11:03:50 ERROR: License server not responding after 71 retries
+2026-01-15 11:03:41 ERROR: Hold time violated at register uart_tx
+2026-01-15 11:03:03 WARNING: Memory allocation of 20 MB failed
+2026-01-15 11:03:41 ERROR: Floating input pin on instance alu
+2026-01-15 11:03:33 WARNING: Missing semicolon in module u_dma
+2026-01-15 11:03:24 ERROR: Undeclared identifier 'clk_core' at line 37
+2026-01-15 11:03:50 ERROR: Floating input pin on instance data_bus
+2026-01-15 11:04:35 ERROR: Port clk_core is unconnected
+2026-01-15 11:04:58 ERROR: Net synth has multiple drivers
+2026-01-15 11:04:42 ERROR: Undeclared identifier 'alu' at line 75
+2026-01-15 11:04:42 WARNING: Net synth has multiple drivers
+2026-01-15 11:04:35 ERROR: Process exceeded memory limit in stage alu
+2026-01-15 11:04:53 ERROR: Port synth is unconnected
+2026-01-15 11:04:27 ERROR: Out of memory while elaborating synth
+2026-01-15 11:04:13 ERROR: Hold time violated at register clk_core
+2026-01-15 11:04:09 ERROR: License checkout failed for feature fifo_ctrl
+2026-01-15 11:04:54 INFO: Stage completed
+2026-01-15 11:04:56 ERROR: Process exceeded memory limit in stage uart_tx
+2026-01-15 11:04:24 ERROR: Floating input pin on instance fifo_ctrl
+2026-01-15 11:05:53 INFO: Stage completed
+2026-01-15 11:06:26 WARNING: Missing semicolon in module u_dma
+2026-01-15 11:06:46 INFO: Stage completed
+2026-01-15 11:06:28 INFO: Stage completed
+2026-01-15 11:07:47 INFO: Stage completed
+2026-01-15 11:07:51 WARNING: Missing semicolon in module fifo_ctrl
+2026-01-15 11:07:28 WARNING: Undeclared identifier 'synth' at line 74
+2026-01-15 11:08:10 WARNING: No available license seats for data_bus
+2026-01-15 11:08:03 WARNING: Out of memory while elaborating uart_tx
+2026-01-15 11:09:23 INFO: Stage completed
+2026-01-15 11:09:06 INFO: Stage completed
+2026-01-15 11:09:48 WARNING: Out of memory while elaborating clk_core
+2026-01-15 11:10:57 INFO: Stage completed
+2026-01-15 11:11:27 INFO: Stage completed
+2026-01-15 11:11:58 INFO: Stage completed
+2026-01-15 11:11:28 INFO: Stage completed
+2026-01-15 11:12:23 ERROR: License checkout failed for feature u_dma
+2026-01-15 11:12:05 INFO: Stage completed
+2026-01-15 11:13:20 INFO: Stage completed
+2026-01-15 11:13:18 ERROR: Port fifo_ctrl is unconnected
+2026-01-15 11:14:08 INFO: Stage completed
+2026-01-15 11:14:57 WARNING: License server not responding after 1 retries
+2026-01-15 11:15:13 INFO: Stage completed
+2026-01-15 11:16:46 INFO: Stage completed
+2026-01-15 11:17:07 INFO: Stage completed
+2026-01-15 11:17:15 WARNING: Undeclared identifier 'alu' at line 7
+2026-01-15 11:17:50 INFO: Stage completed
+2026-01-15 11:18:07 INFO: Stage completed
+2026-01-15 11:18:40 WARNING: No available license seats for data_bus
+2026-01-15 11:18:15 INFO: Stage completed
+2026-01-15 11:19:27 INFO: Stage completed
+2026-01-15 11:19:22 INFO: Stage completed
+2026-01-15 11:19:26 INFO: Stage completed
+2026-01-15 11:20:05 INFO: Stage completed
+2026-01-15 11:21:50 ERROR: Clock data_bus has negative slack of -0.65 ns
+2026-01-15 11:21:02 ERROR: Out of memory while elaborating u_dma
+2026-01-15 11:21:23 INFO: Stage completed
+2026-01-15 11:22:46 WARNING: Port clk_core is unconnected
+2026-01-15 11:22:06 INFO: Stage completed
+2026-01-15 11:23:34 WARNING: Port alu is unconnected
+2026-01-15 11:23:41 INFO: Stage completed
+2026-01-15 11:23:49 INFO: Stage completed
+2026-01-15 11:24:44 INFO: Stage completed
+2026-01-15 11:24:11 INFO: Stage completed
+2026-01-15 11:24:02 WARNING: Clock uart_tx has negative slack of -0.59 ns
+2026-01-15 11:25:50 INFO: Stage completed
+2026-01-15 11:25:02 INFO: Stage completed
+2026-01-15 11:26:30 ERROR: Memory allocation of 70 MB failed
+2026-01-15 11:26:48 INFO: Stage completed
+2026-01-15 11:27:22 INFO: Stage completed
+2026-01-15 11:27:07 WARNING: Clock clk_core has negative slack of -0.35 ns
+2026-01-15 11:27:57 WARNING: License server not responding after 57 retries
+2026-01-15 11:28:11 INFO: Stage completed
+2026-01-15 11:28:31 INFO: Stage completed
+2026-01-15 11:29:46 ERROR: Memory allocation of 11 MB failed
+2026-01-15 11:29:27 INFO: Stage completed
+2026-01-15 11:30:06 ERROR: Missing semicolon in module clk_core
+2026-01-15 11:30:42 INFO: Stage completed
+2026-01-15 11:30:28 INFO: Stage completed
+2026-01-15 11:31:28 WARNING: Missing semicolon in module u_dma
+2026-01-15 11:31:55 INFO: Stage completed
+2026-01-15 11:31:50 ERROR: Memory allocation of 82 MB failed
+2026-01-15 11:32:40 INFO: Stage completed
+2026-01-15 11:33:51 INFO: Stage completed
+2026-01-15 11:33:43 WARNING: Syntax error near 'fifo_ctrl' at line 78
+2026-01-15 11:34:04 INFO: Stage completed
+2026-01-15 11:34:41 INFO: Stage completed
+2026-01-15 11:35:36 INFO: Stage completed
+2026-01-15 11:35:09 INFO: Stage completed
+2026-01-15 11:36:23 INFO: Stage completed
+2026-01-15 11:36:48 INFO: Stage completed
+2026-01-15 11:36:08 INFO: Stage completed
+2026-01-15 11:37:20 INFO: Stage completed
+2026-01-15 11:37:15 INFO: Stage completed
+2026-01-15 11:37:33 ERROR: Clock fifo_ctrl has negative slack of -0.64 ns
+2026-01-15 11:38:45 ERROR: Hold time violated at register uart_tx
+2026-01-15 11:38:39 INFO: Stage completed
+2026-01-15 11:39:31 INFO: Stage completed
+2026-01-15 11:39:08 INFO: Stage completed
+2026-01-15 11:40:57 INFO: Stage completed
+2026-01-15 11:41:05 INFO: Stage completed
+2026-01-15 11:41:04 WARNING: Floating input pin on instance clk_core
+2026-01-15 11:41:18 INFO: Stage completed
+2026-01-15 11:42:07 WARNING: Undeclared identifier 'data_bus' at line 29
+2026-01-15 11:42:01 ERROR: Syntax error near 'uart_tx' at line 64
+2026-01-15 11:43:23 INFO: Stage completed
+2026-01-15 11:43:35 INFO: Stage completed
+2026-01-15 11:44:05 INFO: Stage completed
+2026-01-15 11:45:45 INFO: Stage completed
+2026-01-15 11:46:26 INFO: Stage completed
+2026-01-15 11:46:41 WARNING: Out of memory while elaborating fifo_ctrl
+2026-01-15 11:46:29 INFO: Stage completed
+2026-01-15 11:47:08 INFO: Stage completed
+2026-01-15 11:47:49 WARNING: Process exceeded memory limit in stage data_bus
+2026-01-15 11:47:53 ERROR: No available license seats for uart_tx
+2026-01-15 11:48:19 INFO: Stage completed
+2026-01-15 11:49:59 INFO: Stage completed
+2026-01-15 11:50:33 INFO: Stage completed
+2026-01-15 11:50:35 WARNING: Hold time violated at register fifo_ctrl
+2026-01-15 11:50:40 INFO: Stage completed
+2026-01-15 11:51:05 INFO: Stage completed
+2026-01-15 11:51:10 INFO: Stage completed
+2026-01-15 11:52:46 ERROR: Syntax error near 'synth' at line 80
+2026-01-15 11:52:05 ERROR: Floating input pin on instance alu
+2026-01-15 11:52:41 INFO: Stage completed
+2026-01-15 11:53:13 INFO: Stage completed
+2026-01-15 11:53:31 WARNING: No available license seats for synth
+2026-01-15 11:53:30 WARNING: Memory allocation of 39 MB failed
+2026-01-15 11:54:44 WARNING: License server not responding after 10 retries
+2026-01-15 11:55:26 INFO: Stage completed
+2026-01-15 11:56:21 INFO: Stage completed
+2026-01-15 11:56:20 INFO: Stage completed
+2026-01-15 11:57:55 INFO: Stage completed
+2026-01-15 11:57:25 INFO: Stage completed
+2026-01-15 11:57:23 INFO: Stage completed
+2026-01-15 11:58:20 INFO: Stage completed
+2026-01-15 11:58:07 INFO: Stage completed
+2026-01-15 11:58:15 INFO: Stage completed
+2026-01-15 11:59:18 INFO: Stage completed
